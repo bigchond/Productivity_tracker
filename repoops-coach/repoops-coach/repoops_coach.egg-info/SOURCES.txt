@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+repoops_coach/__init__.py
+repoops_coach/__main__.py
+repoops_coach/cli.py
+repoops_coach.egg-info/PKG-INFO
+repoops_coach.egg-info/SOURCES.txt
+repoops_coach.egg-info/dependency_links.txt
+repoops_coach.egg-info/entry_points.txt
+repoops_coach.egg-info/requires.txt
+repoops_coach.egg-info/top_level.txt
+tests/test_cli.py

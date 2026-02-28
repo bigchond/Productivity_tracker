@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "postToolUse": [
+      {
+        "tools": ["Write", "Edit", "MultiEdit"],
+        "filePattern": "*.py",
+        "command": "pytest -q && ruff check ."
+      }
+    ]
+  }
+}

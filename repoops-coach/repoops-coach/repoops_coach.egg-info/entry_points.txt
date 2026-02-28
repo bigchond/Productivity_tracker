@@ -1,0 +1,2 @@
+[console_scripts]
+repoops = repoops_coach.cli:app
